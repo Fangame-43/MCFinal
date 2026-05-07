@@ -3,8 +3,8 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"Eventos_atlas_1", frames: [[0,0,589,317],[591,0,530,285],[1123,0,530,231],[1556,315,265,82],[1655,0,315,103],[0,319,256,82],[258,319,256,82],[1102,322,256,82],[758,392,234,82],[591,287,281,95],[1360,399,234,82],[1596,399,234,82],[0,403,234,82],[1429,483,164,82],[874,287,226,103],[1595,483,140,82],[1737,483,140,82],[1879,483,140,82],[1823,315,214,82],[1655,210,287,103],[1832,399,199,82],[704,476,199,82],[1228,483,199,82],[516,384,240,82],[1655,105,307,103],[236,403,232,82],[994,406,232,82],[470,468,232,82],[1123,233,431,87],[1360,322,169,17]]},
-		{name:"Eventos_atlas_2", frames: [[0,708,1250,610],[0,1320,960,540],[1252,738,679,475],[962,1320,800,600],[0,0,1232,706],[1252,0,736,736]]}
+		{name:"Eventos_atlas_1", frames: [[0,708,1250,610],[0,1320,960,540],[1252,738,679,475],[962,1320,800,600],[0,0,1232,706],[1252,0,736,736]]},
+		{name:"Eventos_atlas_2", frames: [[0,0,589,317],[591,0,530,285],[1123,0,530,231],[1556,315,265,82],[1655,0,315,103],[0,319,256,82],[258,319,256,82],[1102,322,256,82],[758,392,234,82],[591,287,281,95],[1360,399,234,82],[1596,399,234,82],[0,403,234,82],[1429,483,164,82],[874,287,226,103],[1595,483,140,82],[1737,483,140,82],[1879,483,140,82],[1823,315,214,82],[1655,210,287,103],[1832,399,199,82],[704,476,199,82],[1228,483,199,82],[516,384,240,82],[1655,105,307,103],[236,403,232,82],[994,406,232,82],[470,468,232,82],[1123,233,431,87],[1360,322,169,17]]}
 ];
 
 
@@ -28,246 +28,246 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_29 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_88 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_28 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_87 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_31 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_86 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_27 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_85 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_26 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_84 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_25 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_83 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_24 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_82 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_23 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_81 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_22 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_80 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_21 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_79 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_20 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_78 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_19 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_77 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_18 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_76 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_17 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_75 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_16 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_74 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_15 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_73 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_14 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_72 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_13 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_71 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_12 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_70 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_11 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_69 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(19);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_10 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_68 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(20);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_9 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_67 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(21);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_8 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_66 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_7 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_65 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(23);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_6 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_64 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(24);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_5 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_63 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(25);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_4 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_62 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(26);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_3 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_61 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(27);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_2 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_60 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(28);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1 = function() {
-	this.initialize(ss["Eventos_atlas_1"]);
+(lib.CachedBmp_59 = function() {
+	this.initialize(ss["Eventos_atlas_2"]);
 	this.gotoAndStop(29);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Mapadebits11 = function() {
-	this.initialize(ss["Eventos_atlas_2"]);
+	this.initialize(ss["Eventos_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Mapadebits12 = function() {
-	this.initialize(ss["Eventos_atlas_2"]);
+	this.initialize(ss["Eventos_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Mapadebits13 = function() {
-	this.initialize(ss["Eventos_atlas_2"]);
+	this.initialize(ss["Eventos_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Mapadebits2 = function() {
-	this.initialize(ss["Eventos_atlas_2"]);
+	this.initialize(ss["Eventos_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Mapadebits4 = function() {
-	this.initialize(ss["Eventos_atlas_2"]);
+	this.initialize(ss["Eventos_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
@@ -280,7 +280,7 @@ p.nominalBounds = new cjs.Rectangle(0,0,2560,1684);
 
 
 (lib.SEGA = function() {
-	this.initialize(ss["Eventos_atlas_2"]);
+	this.initialize(ss["Eventos_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 // helper functions:
@@ -673,7 +673,7 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:mask_graphics_0,x:152,y:5}).wait(1).to({graphics:mask_graphics_1,x:152,y:8.3}).wait(1).to({graphics:mask_graphics_2,x:152,y:11.6}).wait(1).to({graphics:mask_graphics_3,x:152,y:14.925}).wait(1).to({graphics:mask_graphics_4,x:152,y:18.225}).wait(1).to({graphics:mask_graphics_5,x:152,y:21.525}).wait(1).to({graphics:mask_graphics_6,x:152,y:24.825}).wait(1).to({graphics:mask_graphics_7,x:152,y:28.125}).wait(1).to({graphics:mask_graphics_8,x:152,y:31.425}).wait(1).to({graphics:mask_graphics_9,x:152,y:34.75}).wait(1).to({graphics:mask_graphics_10,x:152,y:38.05}).wait(1).to({graphics:mask_graphics_11,x:152,y:41.35}).wait(1).to({graphics:mask_graphics_12,x:152,y:44.65}).wait(1).to({graphics:mask_graphics_13,x:152,y:47.95}).wait(1).to({graphics:mask_graphics_14,x:152,y:51.25}).wait(1).to({graphics:mask_graphics_15,x:152,y:54.575}).wait(1).to({graphics:mask_graphics_16,x:152,y:57.875}).wait(1).to({graphics:mask_graphics_17,x:152,y:61.175}).wait(1).to({graphics:mask_graphics_18,x:152,y:64.475}).wait(1).to({graphics:mask_graphics_19,x:152,y:67.775}).wait(1).to({graphics:mask_graphics_20,x:152,y:71.075}).wait(1).to({graphics:mask_graphics_21,x:152,y:74.4}).wait(1).to({graphics:mask_graphics_22,x:152,y:77.7}).wait(1).to({graphics:mask_graphics_23,x:152,y:81}).wait(1).to({graphics:mask_graphics_24,x:152,y:84.3}).wait(1).to({graphics:mask_graphics_25,x:152,y:87.6}).wait(1).to({graphics:mask_graphics_26,x:152,y:90.9}).wait(1).to({graphics:mask_graphics_27,x:152,y:94.225}).wait(1).to({graphics:mask_graphics_28,x:152,y:97.525}).wait(1).to({graphics:mask_graphics_29,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_30,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_31,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_32,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_33,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_34,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_35,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_36,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_37,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_38,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_39,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_40,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_41,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_42,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_43,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_44,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_45,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_46,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_47,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_48,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_49,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_50,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_51,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_52,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_53,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_54,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_55,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_56,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_57,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_58,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_59,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_60,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_61,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_62,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_63,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_64,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_65,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_66,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_67,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_68,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_69,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_70,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_71,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_72,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_73,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_74,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_75,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_76,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_77,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_78,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_79,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_80,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_81,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_82,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_83,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_84,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_85,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_86,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_87,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_88,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_89,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_90,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_91,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_92,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_93,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_94,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_95,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_96,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_97,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_98,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_99,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_100,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_101,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_102,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_103,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_104,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_105,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_106,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_107,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_108,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_109,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_110,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_111,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_112,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_113,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_114,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_115,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_116,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_117,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_118,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_119,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_120,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_121,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_122,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_123,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_124,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_125,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_126,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_127,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_128,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_129,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_130,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_131,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_132,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_133,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_134,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_135,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_136,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_137,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_138,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_139,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_140,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_141,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_142,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_143,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_144,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_145,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_146,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_147,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_148,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_149,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_150,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_151,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_152,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_153,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_154,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_155,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_156,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_157,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_158,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_159,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_160,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_161,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_162,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_163,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_164,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_165,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_166,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_167,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_168,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_169,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_170,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_171,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_172,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_173,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_174,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_175,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_176,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_177,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_178,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_179,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_180,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_181,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_182,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_183,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_184,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_185,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_186,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_187,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_188,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_189,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_190,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_191,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_192,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_193,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_194,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_195,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_196,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_197,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_198,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_199,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_200,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_201,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_202,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_203,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_204,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_205,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_206,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_207,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_208,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_209,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_210,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_211,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_212,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_213,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_214,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_215,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_216,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_217,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_218,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_219,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_220,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_221,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_222,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_223,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_224,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_225,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_226,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_227,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_228,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_229,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_230,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_231,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_232,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_233,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_234,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_235,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_236,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_237,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_238,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_239,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_240,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_241,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_242,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_243,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_244,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_245,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_246,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_247,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_248,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_249,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_250,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_251,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_252,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_253,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_254,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_255,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_256,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_257,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_258,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_259,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_260,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_261,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_262,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_263,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_264,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_265,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_266,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_267,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_268,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_269,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_270,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_271,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_272,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_273,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_274,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_275,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_276,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_277,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_278,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_279,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_280,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_281,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_282,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_283,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_284,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_285,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_286,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_287,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_288,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_289,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_290,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_291,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_292,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_293,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_294,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_295,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_296,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_297,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_298,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_299,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_300,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_301,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_302,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_303,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_304,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_305,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_306,x:152,y:100.825}).wait(1));
 
 	// Capa_2
-	this.instance = new lib.CachedBmp_29();
+	this.instance = new lib.CachedBmp_88();
 	this.instance.setTransform(8,21.25,0.4501,0.4501);
 
 	var maskedShapeInstanceList = [this.instance];
@@ -1140,7 +1140,7 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:mask_graphics_0,x:152,y:5}).wait(1).to({graphics:mask_graphics_1,x:152,y:8.3}).wait(1).to({graphics:mask_graphics_2,x:152,y:11.6}).wait(1).to({graphics:mask_graphics_3,x:152,y:14.925}).wait(1).to({graphics:mask_graphics_4,x:152,y:18.225}).wait(1).to({graphics:mask_graphics_5,x:152,y:21.525}).wait(1).to({graphics:mask_graphics_6,x:152,y:24.825}).wait(1).to({graphics:mask_graphics_7,x:152,y:28.125}).wait(1).to({graphics:mask_graphics_8,x:152,y:31.425}).wait(1).to({graphics:mask_graphics_9,x:152,y:34.75}).wait(1).to({graphics:mask_graphics_10,x:152,y:38.05}).wait(1).to({graphics:mask_graphics_11,x:152,y:41.35}).wait(1).to({graphics:mask_graphics_12,x:152,y:44.65}).wait(1).to({graphics:mask_graphics_13,x:152,y:47.95}).wait(1).to({graphics:mask_graphics_14,x:152,y:51.25}).wait(1).to({graphics:mask_graphics_15,x:152,y:54.575}).wait(1).to({graphics:mask_graphics_16,x:152,y:57.875}).wait(1).to({graphics:mask_graphics_17,x:152,y:61.175}).wait(1).to({graphics:mask_graphics_18,x:152,y:64.475}).wait(1).to({graphics:mask_graphics_19,x:152,y:67.775}).wait(1).to({graphics:mask_graphics_20,x:152,y:71.075}).wait(1).to({graphics:mask_graphics_21,x:152,y:74.4}).wait(1).to({graphics:mask_graphics_22,x:152,y:77.7}).wait(1).to({graphics:mask_graphics_23,x:152,y:81}).wait(1).to({graphics:mask_graphics_24,x:152,y:84.3}).wait(1).to({graphics:mask_graphics_25,x:152,y:87.6}).wait(1).to({graphics:mask_graphics_26,x:152,y:90.9}).wait(1).to({graphics:mask_graphics_27,x:152,y:94.225}).wait(1).to({graphics:mask_graphics_28,x:152,y:97.525}).wait(1).to({graphics:mask_graphics_29,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_30,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_31,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_32,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_33,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_34,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_35,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_36,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_37,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_38,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_39,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_40,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_41,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_42,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_43,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_44,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_45,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_46,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_47,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_48,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_49,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_50,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_51,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_52,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_53,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_54,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_55,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_56,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_57,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_58,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_59,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_60,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_61,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_62,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_63,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_64,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_65,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_66,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_67,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_68,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_69,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_70,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_71,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_72,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_73,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_74,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_75,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_76,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_77,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_78,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_79,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_80,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_81,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_82,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_83,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_84,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_85,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_86,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_87,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_88,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_89,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_90,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_91,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_92,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_93,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_94,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_95,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_96,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_97,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_98,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_99,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_100,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_101,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_102,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_103,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_104,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_105,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_106,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_107,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_108,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_109,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_110,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_111,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_112,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_113,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_114,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_115,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_116,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_117,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_118,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_119,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_120,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_121,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_122,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_123,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_124,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_125,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_126,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_127,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_128,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_129,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_130,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_131,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_132,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_133,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_134,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_135,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_136,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_137,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_138,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_139,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_140,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_141,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_142,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_143,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_144,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_145,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_146,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_147,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_148,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_149,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_150,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_151,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_152,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_153,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_154,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_155,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_156,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_157,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_158,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_159,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_160,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_161,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_162,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_163,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_164,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_165,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_166,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_167,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_168,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_169,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_170,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_171,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_172,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_173,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_174,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_175,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_176,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_177,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_178,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_179,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_180,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_181,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_182,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_183,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_184,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_185,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_186,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_187,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_188,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_189,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_190,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_191,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_192,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_193,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_194,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_195,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_196,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_197,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_198,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_199,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_200,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_201,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_202,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_203,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_204,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_205,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_206,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_207,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_208,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_209,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_210,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_211,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_212,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_213,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_214,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_215,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_216,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_217,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_218,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_219,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_220,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_221,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_222,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_223,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_224,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_225,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_226,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_227,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_228,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_229,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_230,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_231,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_232,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_233,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_234,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_235,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_236,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_237,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_238,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_239,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_240,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_241,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_242,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_243,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_244,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_245,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_246,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_247,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_248,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_249,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_250,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_251,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_252,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_253,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_254,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_255,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_256,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_257,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_258,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_259,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_260,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_261,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_262,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_263,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_264,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_265,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_266,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_267,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_268,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_269,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_270,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_271,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_272,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_273,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_274,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_275,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_276,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_277,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_278,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_279,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_280,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_281,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_282,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_283,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_284,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_285,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_286,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_287,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_288,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_289,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_290,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_291,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_292,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_293,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_294,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_295,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_296,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_297,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_298,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_299,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_300,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_301,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_302,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_303,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_304,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_305,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_306,x:152,y:100.825}).wait(1));
 
 	// Capa_2
-	this.instance = new lib.CachedBmp_28();
+	this.instance = new lib.CachedBmp_87();
 	this.instance.setTransform(8,21.3,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance];
@@ -1653,7 +1653,7 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:mask_graphics_0,x:152,y:5}).wait(1).to({graphics:mask_graphics_1,x:152,y:8.3}).wait(1).to({graphics:mask_graphics_2,x:152,y:11.6}).wait(1).to({graphics:mask_graphics_3,x:152,y:14.925}).wait(1).to({graphics:mask_graphics_4,x:152,y:18.225}).wait(1).to({graphics:mask_graphics_5,x:152,y:21.525}).wait(1).to({graphics:mask_graphics_6,x:152,y:24.825}).wait(1).to({graphics:mask_graphics_7,x:152,y:28.125}).wait(1).to({graphics:mask_graphics_8,x:152,y:31.425}).wait(1).to({graphics:mask_graphics_9,x:152,y:34.75}).wait(1).to({graphics:mask_graphics_10,x:152,y:38.05}).wait(1).to({graphics:mask_graphics_11,x:152,y:41.35}).wait(1).to({graphics:mask_graphics_12,x:152,y:44.65}).wait(1).to({graphics:mask_graphics_13,x:152,y:47.95}).wait(1).to({graphics:mask_graphics_14,x:152,y:51.25}).wait(1).to({graphics:mask_graphics_15,x:152,y:54.575}).wait(1).to({graphics:mask_graphics_16,x:152,y:57.875}).wait(1).to({graphics:mask_graphics_17,x:152,y:61.175}).wait(1).to({graphics:mask_graphics_18,x:152,y:64.475}).wait(1).to({graphics:mask_graphics_19,x:152,y:67.775}).wait(1).to({graphics:mask_graphics_20,x:152,y:71.075}).wait(1).to({graphics:mask_graphics_21,x:152,y:74.4}).wait(1).to({graphics:mask_graphics_22,x:152,y:77.7}).wait(1).to({graphics:mask_graphics_23,x:152,y:81}).wait(1).to({graphics:mask_graphics_24,x:152,y:84.3}).wait(1).to({graphics:mask_graphics_25,x:152,y:87.6}).wait(1).to({graphics:mask_graphics_26,x:152,y:90.9}).wait(1).to({graphics:mask_graphics_27,x:152,y:94.225}).wait(1).to({graphics:mask_graphics_28,x:152,y:97.525}).wait(1).to({graphics:mask_graphics_29,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_30,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_31,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_32,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_33,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_34,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_35,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_36,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_37,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_38,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_39,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_40,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_41,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_42,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_43,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_44,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_45,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_46,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_47,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_48,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_49,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_50,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_51,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_52,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_53,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_54,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_55,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_56,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_57,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_58,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_59,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_60,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_61,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_62,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_63,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_64,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_65,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_66,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_67,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_68,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_69,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_70,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_71,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_72,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_73,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_74,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_75,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_76,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_77,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_78,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_79,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_80,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_81,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_82,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_83,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_84,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_85,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_86,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_87,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_88,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_89,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_90,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_91,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_92,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_93,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_94,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_95,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_96,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_97,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_98,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_99,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_100,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_101,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_102,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_103,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_104,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_105,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_106,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_107,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_108,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_109,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_110,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_111,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_112,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_113,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_114,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_115,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_116,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_117,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_118,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_119,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_120,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_121,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_122,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_123,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_124,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_125,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_126,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_127,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_128,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_129,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_130,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_131,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_132,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_133,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_134,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_135,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_136,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_137,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_138,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_139,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_140,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_141,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_142,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_143,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_144,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_145,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_146,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_147,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_148,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_149,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_150,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_151,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_152,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_153,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_154,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_155,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_156,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_157,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_158,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_159,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_160,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_161,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_162,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_163,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_164,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_165,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_166,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_167,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_168,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_169,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_170,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_171,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_172,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_173,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_174,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_175,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_176,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_177,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_178,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_179,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_180,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_181,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_182,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_183,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_184,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_185,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_186,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_187,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_188,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_189,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_190,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_191,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_192,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_193,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_194,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_195,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_196,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_197,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_198,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_199,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_200,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_201,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_202,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_203,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_204,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_205,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_206,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_207,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_208,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_209,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_210,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_211,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_212,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_213,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_214,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_215,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_216,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_217,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_218,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_219,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_220,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_221,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_222,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_223,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_224,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_225,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_226,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_227,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_228,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_229,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_230,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_231,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_232,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_233,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_234,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_235,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_236,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_237,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_238,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_239,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_240,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_241,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_242,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_243,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_244,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_245,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_246,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_247,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_248,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_249,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_250,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_251,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_252,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_253,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_254,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_255,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_256,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_257,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_258,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_259,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_260,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_261,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_262,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_263,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_264,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_265,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_266,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_267,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_268,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_269,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_270,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_271,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_272,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_273,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_274,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_275,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_276,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_277,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_278,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_279,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_280,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_281,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_282,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_283,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_284,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_285,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_286,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_287,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_288,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_289,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_290,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_291,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_292,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_293,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_294,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_295,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_296,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_297,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_298,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_299,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_300,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_301,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_302,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_303,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_304,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_305,x:152,y:100.825}).wait(1).to({graphics:mask_graphics_306,x:152,y:100.825}).wait(1));
 
 	// Capa_2
-	this.instance = new lib.CachedBmp_31();
+	this.instance = new lib.CachedBmp_86();
 	this.instance.setTransform(8,21.3,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance];
@@ -1873,19 +1873,19 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_23();
+	this.instance = new lib.CachedBmp_81();
 	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_24();
+	this.instance_1 = new lib.CachedBmp_82();
 	this.instance_1.setTransform(0,0,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_25();
+	this.instance_2 = new lib.CachedBmp_83();
 	this.instance_2.setTransform(0,0,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_27();
+	this.instance_3 = new lib.CachedBmp_85();
 	this.instance_3.setTransform(0,0,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_26();
+	this.instance_4 = new lib.CachedBmp_84();
 	this.instance_4.setTransform(-14.05,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_4},{t:this.instance_3}]},1).wait(1));
@@ -1908,19 +1908,19 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_18();
+	this.instance = new lib.CachedBmp_76();
 	this.instance.setTransform(-23.2,0,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_19();
+	this.instance_1 = new lib.CachedBmp_77();
 	this.instance_1.setTransform(-23.2,0,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_20();
+	this.instance_2 = new lib.CachedBmp_78();
 	this.instance_2.setTransform(-23.2,0,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_22();
+	this.instance_3 = new lib.CachedBmp_80();
 	this.instance_3.setTransform(-23.2,0,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_21();
+	this.instance_4 = new lib.CachedBmp_79();
 	this.instance_4.setTransform(-34.8,0.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_4},{t:this.instance_3}]},1).wait(1));
@@ -1943,19 +1943,19 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_13();
+	this.instance = new lib.CachedBmp_71();
 	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_14();
+	this.instance_1 = new lib.CachedBmp_72();
 	this.instance_1.setTransform(0,0,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_15();
+	this.instance_2 = new lib.CachedBmp_73();
 	this.instance_2.setTransform(0,0,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_17();
+	this.instance_3 = new lib.CachedBmp_75();
 	this.instance_3.setTransform(0,0,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_16();
+	this.instance_4 = new lib.CachedBmp_74();
 	this.instance_4.setTransform(-21.15,-3,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_4},{t:this.instance_3}]},1).wait(1));
@@ -1978,19 +1978,19 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_8();
+	this.instance = new lib.CachedBmp_66();
 	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_9();
+	this.instance_1 = new lib.CachedBmp_67();
 	this.instance_1.setTransform(0,0,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_10();
+	this.instance_2 = new lib.CachedBmp_68();
 	this.instance_2.setTransform(0,0,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_12();
+	this.instance_3 = new lib.CachedBmp_70();
 	this.instance_3.setTransform(0,0,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_11();
+	this.instance_4 = new lib.CachedBmp_69();
 	this.instance_4.setTransform(-21.1,-3,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_4},{t:this.instance_3}]},1).wait(1));
@@ -2013,19 +2013,19 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_3();
+	this.instance = new lib.CachedBmp_61();
 	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_4();
+	this.instance_1 = new lib.CachedBmp_62();
 	this.instance_1.setTransform(0,0,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_5();
+	this.instance_2 = new lib.CachedBmp_63();
 	this.instance_2.setTransform(0,0,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_7();
+	this.instance_3 = new lib.CachedBmp_65();
 	this.instance_3.setTransform(0,0,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_6();
+	this.instance_4 = new lib.CachedBmp_64();
 	this.instance_4.setTransform(-21.15,-3,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_4},{t:this.instance_3}]},1).wait(1));
@@ -2257,7 +2257,7 @@ if (reversed == null) { reversed = false; }
 		/*
 		Carga la URL en una ventana nueva del navegador.
 		*/
-		window.open('Pagina35Aniversario.html', '_self');
+		window.open('index.html', '_self');
 		});
 		
 		
@@ -2370,10 +2370,10 @@ if (reversed == null) { reversed = false; }
 	this.instance_3.setTransform(919.3,256.25,1.1108,1.0809);
 	new cjs.ButtonHelper(this.instance_3, 0, 1, 2, false, new lib.Símbolo3(), 3);
 
-	this.instance_4 = new lib.CachedBmp_2();
+	this.instance_4 = new lib.CachedBmp_60();
 	this.instance_4.setTransform(549.85,142.85,0.5,0.5);
 
-	this.instance_5 = new lib.CachedBmp_1();
+	this.instance_5 = new lib.CachedBmp_59();
 	this.instance_5.setTransform(617.85,192.9,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1}]}).wait(389));
@@ -2391,9 +2391,9 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/Mapadebits7.png?1778098553530", id:"Mapadebits7"},
-		{src:"images/Eventos_atlas_1.png?1778098553006", id:"Eventos_atlas_1"},
-		{src:"images/Eventos_atlas_2.png?1778098553006", id:"Eventos_atlas_2"}
+		{src:"images/Mapadebits7.png?1778175567981", id:"Mapadebits7"},
+		{src:"images/Eventos_atlas_1.png?1778175567369", id:"Eventos_atlas_1"},
+		{src:"images/Eventos_atlas_2.png?1778175567371", id:"Eventos_atlas_2"}
 	],
 	preloads: []
 };
